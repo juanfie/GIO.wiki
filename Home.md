@@ -1,7 +1,6 @@
 Welcome to the GIO wiki!
 
-[[images/MassesB.pdf]]
-
+![](https://github.com/juanfie/GIO/blob/master/images/MassesB.pdf)
 The files you will find in this repository are:
 
 gravitational_interactions_v4_1_5_LION.pdf
