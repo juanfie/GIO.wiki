@@ -1,6 +1,6 @@
 Welcome to the GIO wiki!
 
-![](images/MassesB.pdf)
+[[images/MassesB.pdf]]
 
 The files you will find in this repository are:
 
