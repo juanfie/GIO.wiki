@@ -1,6 +1,6 @@
 Welcome to the GIO wiki!
 
-![](https://dep.fie.umich.mx/~juan/MassesB.pdf)
+![](https://dep.fie.umich.mx/~juan/MassesB.png)
 The files you will find in this repository are:
 
 gravitational_interactions_v4_1_5_LION.pdf
